@@ -32,7 +32,7 @@
             this.BtnGenerar = new System.Windows.Forms.Button();
             this.TboxNumeroBase = new System.Windows.Forms.TextBox();
             this.LboxNumeros = new System.Windows.Forms.ListBox();
-            this.BtnBusquedaLineal = new System.Windows.Forms.Button();
+            this.BtnBusquedaBinaria = new System.Windows.Forms.Button();
             this.SuspendLayout();
             // 
             // label1
@@ -72,22 +72,22 @@
             this.LboxNumeros.TabIndex = 3;
             this.LboxNumeros.SelectedIndexChanged += new System.EventHandler(this.LboxNumeros_SelectedIndexChanged);
             // 
-            // BtnBusquedaLineal
+            // BtnBusquedaBinaria
             // 
-            this.BtnBusquedaLineal.Location = new System.Drawing.Point(504, 63);
-            this.BtnBusquedaLineal.Name = "BtnBusquedaLineal";
-            this.BtnBusquedaLineal.Size = new System.Drawing.Size(75, 46);
-            this.BtnBusquedaLineal.TabIndex = 4;
-            this.BtnBusquedaLineal.Text = "Busqueda Lineal";
-            this.BtnBusquedaLineal.UseVisualStyleBackColor = true;
-            this.BtnBusquedaLineal.Click += new System.EventHandler(this.BtnBusquedaLineal_Click);
+            this.BtnBusquedaBinaria.Location = new System.Drawing.Point(504, 63);
+            this.BtnBusquedaBinaria.Name = "BtnBusquedaBinaria";
+            this.BtnBusquedaBinaria.Size = new System.Drawing.Size(75, 46);
+            this.BtnBusquedaBinaria.TabIndex = 4;
+            this.BtnBusquedaBinaria.Text = "Busqueda Binaria";
+            this.BtnBusquedaBinaria.UseVisualStyleBackColor = true;
+            this.BtnBusquedaBinaria.Click += new System.EventHandler(this.BtnBusquedaLineal_Click);
             // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Controls.Add(this.BtnBusquedaLineal);
+            this.Controls.Add(this.BtnBusquedaBinaria);
             this.Controls.Add(this.LboxNumeros);
             this.Controls.Add(this.TboxNumeroBase);
             this.Controls.Add(this.BtnGenerar);
@@ -106,7 +106,7 @@
         private System.Windows.Forms.Button BtnGenerar;
         private System.Windows.Forms.TextBox TboxNumeroBase;
         private System.Windows.Forms.ListBox LboxNumeros;
-        private System.Windows.Forms.Button BtnBusquedaLineal;
+        private System.Windows.Forms.Button BtnBusquedaBinaria;
     }
 }
 
